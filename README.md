@@ -43,7 +43,7 @@ Every feature claim on `index.html` is sourced from a currently-shipped capabili
 
 **Deliberately excluded** (verified NOT live as of 2026-07-12, despite being adjacent to dialogue):
 - **Coach-generated checklists/documents mid-conversation** — the tool-use-mid-dialogue capability exists in code but ships dark: `COACH_DIALOGUE_TOOLS_ENABLED = false` in `lib/feature-flags.ts` (both the client flag and the server-side `COACH_DIALOGUE_TOOLS_ENABLED` env var must flip before this is real).
-- **Session history / past-conversation transcripts** — ADR-009's decision log is explicit: *"History surface: none in v1 beyond the existing Recent Progress read-back. Past-session transcripts are a real feature deferred on its own merits, not an accidental omission."*
+- **Session history / past-conversation transcripts** — CORRECTION (same day, later that session): this SHIPPED to the app's master on 2026-07-12 (per-goal session history + transcripts — the feature ADR-009 decision 7 had deferred "on its own merits" was built and merged hours after this copy was drafted). It is now a legitimate capability claim, excluded from v1 copy only by timing. Fine to add in a future copy pass.
 - SMS nudges as available (code-complete, dispatch-disabled pending Twilio A2P), social-media DM channels (Phase 4, not built), any pricing/paywall (Phase 3 has no monetization yet).
 
 ## Setup
