@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Towardist</title>
+  <meta name="description" content="Towardist's Privacy Policy: what information we collect, how it's used, and the choices you have." />
+  <link rel="canonical" href="https://towardist.com/privacy" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css?v=1" />
+</head>
+<body class="legal">
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="../index.html">
+          <svg class="mark" viewBox="0 0 24 24" aria-hidden="true">
+            <defs>
+              <linearGradient id="markGrad" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#0FF078" />
+                <stop offset="1" stop-color="#00C4F0" />
+              </linearGradient>
+            </defs>
+            <path d="M4 20 L12 4 L20 20" fill="none" stroke="url(#markGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          Towardist
+        </a>
+        <div class="nav-links">
+          <a href="../index.html#product">Product</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <a class="back-link" href="../index.html">&larr; Back to Towardist</a>
+      <h1>Towardist Privacy Policy</h1>
+      <p class="effective">Effective date: July 12, 2026</p>
+
+      <p>Towardist (&ldquo;Towardist,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) is an AI-powered goal-coaching app operated by <strong>Claw Ventures LLC</strong>, a Maryland limited liability company. This Privacy Policy explains what information we collect, how we use it, and the choices you have.</p>
+
+      <h2>1. Information We Collect</h2>
+      <p><strong>Account information:</strong> email address and password (via Supabase Auth), display name, timezone, and &mdash; if you enable SMS nudges &mdash; phone number.</p>
+      <p><strong>Goal and coaching content you provide:</strong> goals, milestones, progress notes and mood check-ins, and anything you type or upload during a coaching session.</p>
+      <p><strong>Uploaded files (&ldquo;artifacts&rdquo;):</strong> documents, images, or audio you upload to give the AI coach context (e.g., a resume, a workout log, a voice memo). We extract structured information from these files (summaries, entities, dates, metrics) to power coaching. Sensitive categories (e.g., medical or financial content) are handled with extra care &mdash; our extraction pipeline may deliberately omit storing raw extracted text for these categories, keeping only the structured signal needed to coach you.</p>
+      <p><strong>Coaching engagement history:</strong> which coaching prompts (&ldquo;cues&rdquo;) you were shown, and whether you acted on, deferred, rejected, or ignored them. This is how the app learns what coaching style works for you.</p>
+      <p><strong>Notification preferences:</strong> which channels you&rsquo;ve enabled (push, email, and &mdash; if activated &mdash; SMS), quiet hours, and frequency settings.</p>
+      <p><strong>Basic product-usage analytics:</strong> we log a small set of app events (e.g., &ldquo;goal created,&rdquo; &ldquo;cue shown,&rdquo; &ldquo;cue acted on&rdquo;) to understand usage patterns and improve the product. These events are <strong>id/category/count-based only &mdash; no free text, no message content</strong> &mdash; by design, our analytics table structurally cannot store notes, goal titles, or coaching text.</p>
+      <p><strong>Device/push token:</strong> if you enable push notifications, we store a device token (via Expo/Firebase Cloud Messaging) to deliver them.</p>
+
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li>To generate personalized coaching content &mdash; AI-generated &ldquo;personas,&rdquo; milestone suggestions, and session cues tailored to your goals.</li>
+        <li>To extract and reference content from files you upload, so the coach can incorporate context you&rsquo;ve given it.</li>
+        <li>To deliver nudges and reminders through the channels you&rsquo;ve enabled (push, email, SMS if activated).</li>
+        <li>To send a weekly recap email summarizing your goal activity (sessions, actions taken, milestones completed). This is <strong>on by default</strong>; you can turn it off anytime in Settings, and every recap email includes a one-click unsubscribe link.</li>
+        <li>To learn, in aggregate, which coaching approaches tend to work (e.g., &ldquo;encouragement&rdquo; vs. &ldquo;accountability&rdquo; framing) &mdash; this collective-learning signal is derived from de-identified, structured outcome data, not your raw goal text.</li>
+        <li>To monitor and fix errors (see Sentry, below) and to answer support requests.</li>
+      </ul>
+      <p><strong>We do not sell your personal information</strong>, and we do not use your goal or coaching content to train third-party AI models beyond what&rsquo;s needed to generate your own coaching responses (see Section 3).</p>
+
+      <h2>3. AI Processing &amp; Subprocessors</h2>
+      <p>To generate coaching content, Towardist sends relevant goal, session, and artifact content to:</p>
+      <ul>
+        <li><strong>Anthropic (Claude API)</strong> &mdash; generates coaching personas, milestone suggestions, session cues, and artifact recommendations.</li>
+        <li><strong>Groq</strong> &mdash; transcribes audio artifacts you upload (e.g., voice memos) into text.</li>
+      </ul>
+      <p>Per Anthropic&rsquo;s and Groq&rsquo;s API terms, <strong>content submitted through their APIs is not used to train their models</strong> (this differs from consumer chat products &mdash; API usage has separate terms).</p>
+      <p>Other service providers (&ldquo;subprocessors&rdquo;) that support the app:</p>
+      <table>
+        <thead><tr><th>Provider</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase</td><td>Database, authentication, and file storage hosting</td></tr>
+          <tr><td>Anthropic</td><td>AI coaching-content generation (Claude API)</td></tr>
+          <tr><td>Groq</td><td>Audio transcription for uploaded voice artifacts</td></tr>
+          <tr><td>Resend</td><td>Transactional and recap email delivery (from noreply@towardist.com)</td></tr>
+          <tr><td>Twilio</td><td>SMS nudge delivery &mdash; not yet active</td></tr>
+          <tr><td>Expo / Google Firebase Cloud Messaging (FCM)</td><td>Push notification delivery</td></tr>
+          <tr><td>Sentry</td><td>Error/crash reporting for app reliability. We deliberately avoid sending goal text, coaching content, or file contents to Sentry &mdash; only technical error details.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>4. SMS Messaging (Text Nudges)</h2>
+      <p>SMS nudges are <strong>opt-in only</strong> and currently <strong>not active</strong> while we complete carrier registration (A2P 10DLC). When enabled:</p>
+      <ul>
+        <li>You will only receive SMS nudges if you explicitly opt in (add and confirm a phone number and enable the SMS channel in Settings).</li>
+        <li>Message and data rates may apply.</li>
+        <li><strong>Reply STOP at any time to cancel.</strong> Every SMS nudge includes this opt-out instruction.</li>
+        <li><strong>We do not share your phone number or SMS opt-in status with third parties for their own marketing purposes.</strong> Your number is used solely to deliver Towardist nudges via our SMS provider (Twilio).</li>
+        <li>If a message to your number fails permanently (e.g., you&rsquo;ve opted out, the number is invalid, or it&rsquo;s a landline), we automatically stop sending to it.</li>
+      </ul>
+
+      <h2>5. Email Communications</h2>
+      <ul>
+        <li><strong>Nudge emails</strong> and the <strong>weekly recap email</strong> are sent via Resend from noreply@towardist.com.</li>
+        <li>The weekly recap is on by default; you can disable it in Settings or via the one-click unsubscribe link in any recap email.</li>
+        <li>We do not send third-party marketing email through your address, and we do not share your email address with advertisers.</li>
+      </ul>
+
+      <h2>6. Data Retention &amp; Account Deletion</h2>
+      <p>You can delete your account at any time from within the app. When you do:</p>
+      <ul>
+        <li>Your identity (email, password, phone number) is scrubbed and your login is disabled.</li>
+        <li>Free-text content you typed or that the AI generated about you (goal titles/descriptions, coaching narrative, uploaded file names, extracted document text) is deleted or replaced with a placeholder.</li>
+        <li>Uploaded files are removed from storage.</li>
+        <li>Live push-notification credentials are deleted so a deleted account can never receive a notification.</li>
+        <li><strong>Structured, de-identified behavioral signal</strong> (e.g., &ldquo;a cue with this approach style was acted on&rdquo;) is retained without your identity attached, so it can continue to improve coaching quality for the wider Towardist user base. This data can no longer be traced back to you.</li>
+        <li>This process runs automatically as part of account deletion &mdash; no separate request is needed. If you&rsquo;d like to confirm anything not covered here, contact us (Section 8).</li>
+      </ul>
+
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>Towardist is <strong>not directed at children under 13</strong>, and we do not knowingly collect information from anyone under 13. If you believe a child has provided us information, contact us and we will delete it.</p>
+
+      <h2>8. Your Choices</h2>
+      <ul>
+        <li><strong>Notification channels:</strong> manage push/email/SMS preferences, quiet hours, and the weekly recap toggle in Settings.</li>
+        <li><strong>Unsubscribe:</strong> every recap and nudge email includes an unsubscribe/preferences link; SMS supports STOP.</li>
+        <li><strong>Access/deletion:</strong> delete your account in-app at any time (Section 6). For any other request (e.g., a copy of your data), contact us below.</li>
+      </ul>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this policy as the app evolves. We&rsquo;ll update the effective date above and, for material changes, provide reasonable notice (e.g., an in-app notice or email).</p>
+
+      <h2>10. Governing Law</h2>
+      <p>This policy is governed by the laws of the <strong>State of Maryland</strong>, without regard to conflict-of-laws principles.</p>
+
+      <h2>11. Contact Us</h2>
+      <p>Questions about this policy or your data? Contact us at <strong><a href="mailto:support@towardist.com">support@towardist.com</a></strong>.</p>
+      <p>Claw Ventures LLC<br />306 W Redwood St, Ste 201<br />Baltimore, MD 21201<br />United States</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="wordmark">Toward<em>ist</em></div>
+          <p>&copy; 2026 Claw Ventures LLC &middot; Baltimore, Maryland, USA</p>
+          <p><a href="mailto:support@towardist.com">support@towardist.com</a></p>
+        </div>
+        <div class="foot-links">
+          <a href="../privacy/">Privacy Policy</a>
+          <a href="../terms/">Terms of Service</a>
+        </div>
+      </div>
+      <p class="ver">v1 &middot; 2026-07-12</p>
+    </div>
+  </footer>
+
+  <script src="../script.js?v=1"></script>
+  <script data-goatcounter="https://towardist.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
